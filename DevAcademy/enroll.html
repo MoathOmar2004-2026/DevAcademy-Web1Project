@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy | Enroll Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="brand">DevAcademy</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="schedule.html">Schedule & Fees</a></li>
+                <li><a href="enroll.html" class="active">Enroll Now</a></li>
+                <li><button id="themeBtn" class="btn btn-outline">Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-box">
+            <h2>Student Course Registration</h2>
+            <form id="enrollForm" novalidate>
+                <div class="input-group">
+                    <label for="studentName">Student Full Name *</label>
+                    <input type="text" id="studentName" placeholder="e.g., Youssef Omar">
+                    <span class="error-text" id="errName"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="studentEmail">University or Personal Email *</label>
+                    <input type="email" id="studentEmail" placeholder="student@example.com">
+                    <span class="error-text" id="errEmail"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="selectedCourse">Select Course *</label>
+                    <select id="selectedCourse">
+                        <option value="">-- Choose a Course --</option>
+                        <option value="web">Full-Stack Web Fundamentals ($60)</option>
+                        <option value="android">Android App Development ($80)</option>
+                        <option value="python">Python for AI & Data Science ($70)</option>
+                        <option value="uiux">UI/UX Interface Design ($45)</option>
+                    </select>
+                    <span class="error-text" id="errCourse"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>Current Experience Level *</label>
+                    <div class="radio-row">
+                        <label><input type="radio" name="level" value="beginner"> Beginner</label>
+                        <label><input type="radio" name="level" value="intermediate"> Intermediate</label>
+                        <label><input type="radio" name="level" value="advanced"> Advanced</label>
+                    </div>
+                    <span class="error-text" id="errLevel"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="goals">Your Learning Goals *</label>
+                    <textarea id="goals" rows="4" placeholder="Tell us what you want to build after this course..."></textarea>
+                    <span class="error-text" id="errGoals"></span>
+                </div>
+
+                <div class="input-group">
+                    <label><input type="checkbox" id="agreeCheck"> I confirm that the provided information is accurate *</label>
+                    <span class="error-text" id="errCheck"></span>
+                </div>
+
+                <button type="submit" class="btn">Complete Registration</button>
+                <p id="successBanner" class="success-text"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevAcademy Platform - Web Programming 1 Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

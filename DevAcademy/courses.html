@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy | Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="brand">DevAcademy</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="schedule.html">Schedule & Fees</a></li>
+                <li><a href="enroll.html">Enroll Now</a></li>
+                <li><button id="themeBtn" class="btn btn-outline">Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Available Coding Courses</h2>
+            <div class="filter-bar">
+                <input type="text" id="courseSearch" placeholder="Search course title...">
+                <select id="trackFilter">
+                    <option value="all">All Tracks</option>
+                    <option value="web">Web Development</option>
+                    <option value="mobile">Mobile Apps</option>
+                    <option value="data">AI & Design</option>
+                </select>
+            </div>
+
+            <div class="grid-layout">
+                <article class="card course-card" data-track="web" data-title="Full-Stack Web Fundamentals">
+                    <img src="images/web.jpg" alt="HTML CSS and JavaScript code editor">
+                    <span class="badge">Web Development</span>
+                    <h3>Full-Stack Web Fundamentals</h3>
+                    <p>Learn semantic HTML5, responsive CSS3, and modern JavaScript DOM.</p>
+                    <p class="meta-info">30 Hours | $60</p>
+                    <button class="btn add-plan-btn" data-name="Full-Stack Web Fundamentals" data-hours="30" data-price="60">Add to Study Plan</button>
+                </article>
+
+                <article class="card course-card" data-track="mobile" data-title="Android App Development">
+                    <img src="images/android.jpg" alt="Android smartphone app interface">
+                    <span class="badge">Mobile Apps</span>
+                    <h3>Android App Development</h3>
+                    <p>Build native Android apps using Java, RecyclerView, and Room Database.</p>
+                    <p class="meta-info">40 Hours | $80</p>
+                    <button class="btn add-plan-btn" data-name="Android App Development" data-hours="40" data-price="80">Add to Study Plan</button>
+                </article>
+
+                <article class="card course-card" data-track="data" data-title="Python for AI & Data Science">
+                    <img src="images/python.jpg" alt="Python data analytics charts">
+                    <span class="badge">AI & Design</span>
+                    <h3>Python for AI & Data Science</h3>
+                    <p>Master Python programming, data structures, and machine learning basics.</p>
+                    <p class="meta-info">35 Hours | $70</p>
+                    <button class="btn add-plan-btn" data-name="Python for AI & Data Science" data-hours="35" data-price="70">Add to Study Plan</button>
+                </article>
+
+                <article class="card course-card" data-track="data" data-title="UI/UX Interface Design">
+                    <img src="images/uiux.jpg" alt="Wireframing and mobile UI design">
+                    <span class="badge">AI & Design</span>
+                    <h3>UI/UX Interface Design</h3>
+                    <p>Design clean, user-friendly wireframes and interactive prototypes.</p>
+                    <p class="meta-info">20 Hours | $45</p>
+                    <button class="btn add-plan-btn" data-name="UI/UX Interface Design" data-hours="20" data-price="45">Add to Study Plan</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="plan-box">
+            <h3>My Custom Study Plan (<span id="planCount">0</span> Courses)</h3>
+            <div id="planList">
+                <p style="color: var(--text-light);">No courses added to your study plan yet.</p>
+            </div>
+            <p class="meta-info">Total Duration: <span id="totalHours">0</span> Hours | Total Fee: $<span id="totalCost">0</span></p>
+            <button id="resetPlanBtn" class="btn btn-outline">Clear Study Plan</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DevAcademy Platform - Web Programming 1 Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
